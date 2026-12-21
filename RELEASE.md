@@ -1,8 +1,11 @@
 # STU SDK SigCaptX
 
-## Version 2.19.1
+## Version 2.21.5
 
 ## History
+
+###  Release 2.21.5  21-Dec-2026
+    * Updated OpenSSL from 3.5.9 to 3.5.10 LTS release
 
 ###  Release 2.19.1  09-Oct-2026
     * Changed OpenSSL from 3.6.1 to 3.5.9 LTS release
